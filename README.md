@@ -1,11 +1,10 @@
 # Sweeply
 
-**Czyszczenie i optymalizacja Windows w jednym, lekkim programie. Bez reklam, bez telemetrii.**
+**Czyszczenie i optymalizacja Windows w jednym, lekkim programie.**
 
 > English version: [README.en.md](README.en.md)
 
-<!-- Wstaw tu zrzut ekranu: docs/screenshot-start.png -->
-<!-- Wstaw tu GIF: docs/demo.gif -->
+
 
 ## Co potrafi
 
