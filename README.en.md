@@ -4,8 +4,7 @@
 
 > Polska wersja: [README.md](README.md)
 
-<!-- Add screenshot: docs/screenshot-start.png -->
-<!-- Add GIF: docs/demo.gif -->
+**VirusTotal:** https://www.virustotal.com/gui/file/939fe46afc739df23cd5a6c5e2847af03398574ca353417b498ef41065da76e3?nocache=1
 
 ## Features
 
