@@ -5,6 +5,8 @@
 <p align="center"><b>Pomocnik dla Windows: sprząta, pilnuje porządku i podpowiada, co warto poprawić.</b><br>
 szybkie czyszczenie · mapa dysku · usługi · raport zdrowia · baterie urządzeń</p>
 
+<p align="center"><a href="https://sweeply-app.pages.dev"><b>🌐 Strona internetowa: sweeply-app.pages.dev</b></a></p>
+
 <p align="center">
   <a href="https://github.com/Fryzmek/Sweeply/releases/latest"><img src="https://img.shields.io/github/v/release/Fryzmek/Sweeply?style=flat-square&label=wersja&color=3b82f6" alt="Wersja"></a>
   <a href="https://github.com/Fryzmek/Sweeply/releases"><img src="https://img.shields.io/github/downloads/Fryzmek/Sweeply/total?style=flat-square&label=pobrania&color=2dd4bf" alt="Pobrania"></a>
