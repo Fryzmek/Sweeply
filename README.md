@@ -32,7 +32,7 @@ Budowanie ze źródeł: .NET 8 SDK, potem `dotnet publish src/Sweeply.App -c Rel
 ## Najważniejsze
 
 ### 🗺 Mapa dysku
-Wykres największych folderów i plików. Klik wchodzi głębiej, „Otwórz w Eksploratorze" przenosi prosto do folderu. Kolory pokazują typ plików, a usuwanie idzie do Kosza.
+Wykres największych folderów i plików. Klik wchodzi głębiej, „Otwórz w Eksploratorze" przenosi prosto do folderu. Kolory pokazują typ plików, a usuwanie idzie do Kosza. Ostatni skan jest zapamiętany, więc wynik widać od razu po uruchomieniu, a przycisk **Co urosło** porównuje dwa ostatnie skany i wskazuje foldery, które najbardziej urosły. Nad listą jest pole szukania po nazwie. Skanowanie działa równolegle i jest wyraźnie szybsze.
 
 <p align="center"><img src="docs/screenshots/02-mapa-dysku.png" alt="Mapa dysku" width="820"></p>
 
@@ -42,7 +42,7 @@ Podgląd RAM i procesów, puste foldery, duże pliki, uszkodzone skróty, cache 
 <p align="center"><img src="docs/screenshots/04-uslugi-windows.png" alt="Usługi Windows" width="820"></p>
 
 ### 🩺 Raport zdrowia PC
-Ocena 0–100, dyski, pamięć i autostart, a do tego sekcja **Start systemu** z wpływem programów na czas uruchamiania. Na stronie głównej jest karta **Twój tydzień** z odzyskanym miejscem i aktualizacjami.
+Ocena 0–100, dyski, pamięć i autostart, a do tego sekcja **Start systemu** z wpływem programów na czas uruchamiania. Pod wynikiem widać trend z ostatnich dni. Na stronie głównej jest karta **Twój tydzień** z odzyskanym miejscem i aktualizacjami.
 
 <p align="center"><img src="docs/screenshots/05-raport-zdrowia.png" alt="Raport zdrowia PC" width="820"></p>
 
@@ -54,7 +54,7 @@ Myszy, klawiatury, słuchawki i pady. Podczas ładowania widać napis „Ładowa
 <p align="center"><img src="docs/screenshots/06-baterie-urzadzen.png" alt="Baterie urządzeń" width="820"></p>
 
 ### 🧹 Szybkie czyszczenie
-Jedno kliknięcie na stronie głównej albo w menu zasobnika: Sweeply czyści pliki tymczasowe i cache, a po wszystkim pokazuje, ile miejsca odzyskano. Wyniki zbierają się w karcie **Twój tydzień**. Gdy zrobi się mało miejsca na dysku albo uzbiera się dużo śmieci, dostajesz powiadomienie w tle.
+Jedno kliknięcie na stronie głównej albo w menu zasobnika: Sweeply czyści pliki tymczasowe i cache, a po wszystkim pokazuje, ile miejsca odzyskano. Wyniki zbierają się w karcie **Twój tydzień**. Możesz też uruchomić je bez okna, np. z Harmonogramu zadań: `Sweeply.exe --quick-clean` (wynik trafia do `%LOCALAPPDATA%\Sweeply\quick-clean.log`). Gdy zrobi się mało miejsca na dysku albo uzbiera się dużo śmieci, dostajesz powiadomienie w tle.
 
 ### ✨ I jeszcze
 Czyszczenie plików z podglądem, wyszukiwarka funkcji (Ctrl+K), skróty klawiszowe, cache przeglądarek bez haseł i sesji, autostart, programy i gry, aktualizacje programów i sterowników z punktem przywracania, duplikaty plików, optymalizacja rejestru z kopią zapasową, raport prywatności i kopia ustawień na koncie (Plus). Każdy motyw ma własny efekt przy kursorze, a tryb „Prosty wygląd" wyłącza efekty.
