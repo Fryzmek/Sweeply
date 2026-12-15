@@ -34,7 +34,7 @@ Build from source: .NET 8 SDK, then `dotnet publish src/Sweeply.App -c Release -
 ## Highlights
 
 ### 🗺 Disk map
-Chart of the largest folders and files. Click to drill down, "Open in Explorer" jumps straight to the folder. Colors show file types, deletes go to the Recycle Bin.
+Chart of the largest folders and files. Click to drill down, "Open in Explorer" jumps straight to the folder. Colors show file types, deletes go to the Recycle Bin. The last scan is remembered, so you see results right after launch, and the **What grew** button compares the two latest scans and points to the folders that grew the most. There is a name search box above the list. Scanning runs in parallel and is noticeably faster.
 
 <p align="center"><img src="docs/screenshots/02-mapa-dysku.png" alt="Disk map" width="820"></p>
 
@@ -44,7 +44,7 @@ RAM and process view, empty folders, large files, broken shortcuts, icon cache, 
 <p align="center"><img src="docs/screenshots/04-uslugi-windows.png" alt="Windows services" width="820"></p>
 
 ### 🩺 PC health report
-0–100 score, disks, memory and startup items, plus a **System startup** section showing how programs affect boot time. The home page has a **Your week** card with recovered space and updates.
+0–100 score, disks, memory and startup items, plus a **System startup** section showing how programs affect boot time. A trend of recent days sits below the score. The home page has a **Your week** card with recovered space and updates.
 
 <p align="center"><img src="docs/screenshots/05-raport-zdrowia.png" alt="PC health report" width="820"></p>
 
@@ -56,7 +56,7 @@ Mice, keyboards, headsets and gamepads. While charging you see a "Charging" labe
 <p align="center"><img src="docs/screenshots/06-baterie-urzadzen.png" alt="Device batteries" width="820"></p>
 
 ### 🧹 Quick cleanup
-One click on the home page or in the tray menu: Sweeply cleans temp files and caches and then shows how much space you got back. Results add up in the **Your week** card. When disk space runs low or junk piles up, you get a background notification.
+One click on the home page or in the tray menu: Sweeply cleans temp files and caches and then shows how much space you got back. Results add up in the **Your week** card. You can also run it without a window, for example from Task Scheduler: `Sweeply.exe --quick-clean` (the result goes to `%LOCALAPPDATA%\Sweeply\quick-clean.log`). When disk space runs low or junk piles up, you get a background notification.
 
 ### ✨ And more
 Cleanup with preview, a feature search (Ctrl+K), keyboard shortcuts, browser caches without passwords or sessions, startup manager, programs and games, program and driver updates with a restore point, duplicate finder, registry optimizer with a backup, privacy report and settings backup on your account (Plus). Every theme has its own cursor effect, and "Simple look" turns effects off.
