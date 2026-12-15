@@ -59,7 +59,7 @@ Myszy, klawiatury, słuchawki i pady. Podczas ładowania widać napis „Ładowa
 Jedno kliknięcie na stronie głównej albo w menu zasobnika: Sweeply czyści pliki tymczasowe i cache, a po wszystkim pokazuje, ile miejsca odzyskano. Wyniki zbierają się w karcie **Twój tydzień**. Możesz też uruchomić je bez okna, np. z Harmonogramu zadań: `Sweeply.exe --quick-clean` (wynik trafia do `%LOCALAPPDATA%\Sweeply\quick-clean.log`). Gdy zrobi się mało miejsca na dysku albo uzbiera się dużo śmieci, dostajesz powiadomienie w tle.
 
 ### ✨ I jeszcze
-Czyszczenie plików z podglądem, wyszukiwarka funkcji (Ctrl+K), skróty klawiszowe, cache przeglądarek bez haseł i sesji, autostart, programy i gry, aktualizacje programów i sterowników z punktem przywracania, duplikaty plików, optymalizacja rejestru z kopią zapasową, raport prywatności i kopia ustawień na koncie (Plus). Każdy motyw ma własny efekt przy kursorze, a tryb „Prosty wygląd" wyłącza efekty.
+Czyszczenie plików z podglądem, wyszukiwarka funkcji (pole Szukaj), skróty klawiszowe, cache przeglądarek bez haseł i sesji, autostart, programy i gry, aktualizacje programów i sterowników z punktem przywracania, duplikaty plików, optymalizacja rejestru z kopią zapasową, raport prywatności i kopia ustawień na koncie (Plus). Domyślny motyw to spokojna szarość z efektami, a tryb „Prosty wygląd" wyłącza efekty.
 
 ## Plus
 Funkcje oznaczone jako Plus wymagają klucza Sweeply Plus. W publicznej wersji z tego repozytorium nie ma kont, reklam ani telemetrii.

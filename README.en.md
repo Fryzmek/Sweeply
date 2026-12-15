@@ -5,6 +5,8 @@
 <p align="center"><b>A helper for Windows: it cleans, keeps things tidy and tells you what is worth fixing.</b><br>
 quick cleanup · disk map · services · health report · device batteries</p>
 
+<p align="center"><a href="https://sweeply-app.pages.dev"><b>🌐 Website: sweeply-app.pages.dev</b></a></p>
+
 <p align="center">
   <a href="https://github.com/Fryzmek/Sweeply/releases/latest"><img src="https://img.shields.io/github/v/release/Fryzmek/Sweeply?style=flat-square&label=version&color=3b82f6" alt="Version"></a>
   <a href="https://github.com/Fryzmek/Sweeply/releases"><img src="https://img.shields.io/github/downloads/Fryzmek/Sweeply/total?style=flat-square&label=downloads&color=2dd4bf" alt="Downloads"></a>
@@ -21,7 +23,7 @@ quick cleanup · disk map · services · health report · device batteries</p>
   <img src="docs/screenshots/przeglad.gif" alt="Sweeply overview" width="860">
 </p>
 
-> The app interface is in Polish.
+> The app interface is available in Polish, English and German (switch in Settings).
 
 ## Get started
 
@@ -59,7 +61,7 @@ Mice, keyboards, headsets and gamepads. While charging you see a "Charging" labe
 One click on the home page or in the tray menu: Sweeply cleans temp files and caches and then shows how much space you got back. Results add up in the **Your week** card. You can also run it without a window, for example from Task Scheduler: `Sweeply.exe --quick-clean` (the result goes to `%LOCALAPPDATA%\Sweeply\quick-clean.log`). When disk space runs low or junk piles up, you get a background notification.
 
 ### ✨ And more
-Cleanup with preview, a feature search (Ctrl+K), keyboard shortcuts, browser caches without passwords or sessions, startup manager, programs and games, program and driver updates with a restore point, duplicate finder, registry optimizer with a backup, privacy report and settings backup on your account (Plus). Every theme has its own cursor effect, and "Simple look" turns effects off.
+Cleanup with preview, a feature search (the Search box), keyboard shortcuts, browser caches without passwords or sessions, startup manager, programs and games, program and driver updates with a restore point, duplicate finder, registry optimizer with a backup, privacy report and settings backup on your account (Plus). The default theme is a calm gray with effects on, and "Simple look" turns effects off.
 
 ## Plus
 Features marked Plus need a Sweeply Plus key. The public version from this repository has no accounts, ads or telemetry.
