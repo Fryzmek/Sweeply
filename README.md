@@ -1,53 +1,77 @@
-# Sweeply
+<p align="center">
+  <a href="https://github.com/Fryzmek/Sweeply/releases/latest"><img src="docs/banner.png" alt="Sweeply, sprzątanie i diagnostyka Windows" width="100%"></a>
+</p>
 
-**Czyszczenie i optymalizacja Windows w jednym, lekkim programie.**
+<p align="center"><b>Pomocnik dla Windows: sprząta, pilnuje porządku i podpowiada, co warto poprawić.</b><br>
+szybkie czyszczenie · mapa dysku · usługi · raport zdrowia · baterie urządzeń</p>
 
-> English version: [README.en.md](README.en.md)
+<p align="center">
+  <a href="https://github.com/Fryzmek/Sweeply/releases/latest"><img src="https://img.shields.io/github/v/release/Fryzmek/Sweeply?style=flat-square&label=wersja&color=3b82f6" alt="Wersja"></a>
+  <a href="https://github.com/Fryzmek/Sweeply/releases"><img src="https://img.shields.io/github/downloads/Fryzmek/Sweeply/total?style=flat-square&label=pobrania&color=2dd4bf" alt="Pobrania"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square" alt="Windows 10 i 11">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licencja-PolyForm%20Noncommercial-8b5cf6?style=flat-square" alt="Licencja"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/README-English-64748b?style=flat-square" alt="English"></a>
+</p>
 
-**VirusTotal:** https://www.virustotal.com/gui/file/939fe46afc739df23cd5a6c5e2847af03398574ca353417b498ef41065da76e3?nocache=1
+<p align="center">
+  <a href="docs/SUPPORTED_DEVICES.md"><img src="https://img.shields.io/badge/%F0%9F%94%8B%20Obs%C5%82ugiwane%20urz%C4%85dzenia-zobacz%20list%C4%99-2dd4bf?style=for-the-badge" alt="Obsługiwane urządzenia"></a>
+</p>
 
-## Co potrafi
+<p align="center">
+  <img src="docs/screenshots/przeglad.gif" alt="Przegląd Sweeply" width="860">
+</p>
 
-- **Analiza dysku**: widzisz, co zajmuje miejsce. Menu prawego przycisku, usuwanie do Kosza lub trwale, dodatkowe potwierdzenie przy dużych ilościach danych
-- **Czyszczenie**: pliki tymczasowe, cache, pozostałości po programach
-- **Duplikaty**: lista posortowana według zmarnowanego miejsca
-- **Autostart**: podgląd na żywo, włączanie i wyłączanie jednym kliknięciem
-- **Programy**: zwykłe aplikacje oraz gry ze Steam, Epic i Sklepu Microsoft, odinstalowanie z wymuszeniem usunięcia pozostałości
-- **Aktualizacja programów**: sprawdza zainstalowane programy i aktualizuje je jednym kliknięciem. Gdy trzeba uprawnień administratora, Sweeply sam o nie poprosi i dokończy aktualizację
-- **Sterowniki**: lista, wyszukiwanie nowszych wersji (Windows Update, katalog Microsoft, producenci) i aktualizacja z punktem przywracania
-- **Baterie urządzeń**: stan baterii myszy, klawiatur, słuchawek i padów, z szacowanym czasem pracy
-- **Tryb gry**, **optymalizator rejestru** (także automatyczny), **raport zdrowia komputera** i zarządzanie dyskami (optymalizacja, chkdsk, TRIM)
-- **Samoaktualizacja**: informacja o nowej wersji pojawia się na stronie głównej, a jedno kliknięcie pobiera ją z GitHuba, sprawdza i podmienia program. W Ustawieniach można włączyć aktualizacje automatyczne
-- **Mniejsze zużycie RAM**: program odchudza pamięć po starcie i w tle
+## Zacznij
 
-## Pobieranie
+1. Pobierz `Sweeply.exe` ze strony [Wydań](https://github.com/Fryzmek/Sweeply/releases/latest).
+2. Uruchom plik. Aplikacja prosi o uprawnienia administratora, bo część narzędzi zmienia ustawienia systemu.
+3. Windows SmartScreen może ostrzec o nieznanym wydawcy, bo plik nie ma płatnego certyfikatu Authenticode. Wybierz „Więcej informacji" i „Uruchom mimo to". Suma SHA-256 jest w opisie każdego wydania.
 
-Gotowy plik `.exe` znajdziesz w zakładce [Releases](../../releases). Nie musisz niczego budować.
+Budowanie ze źródeł: .NET 8 SDK, potem `dotnet publish src/Sweeply.App -c Release -r win-x64`.
 
-Windows SmartScreen może pokazać ostrzeżenie dla nowego, niepodpisanego programu. Wybierz „Więcej informacji”, potem „Uruchom mimo to”. Kod jest otwarty, a plik możesz sprawdzić na VirusTotal. Przy każdym wydaniu w opisie podana jest suma SHA-256 pliku.
+## Najważniejsze
 
-## Bezpieczeństwo aktualizacji
+### 🗺 Mapa dysku
+Wykres największych folderów i plików. Klik wchodzi głębiej, „Otwórz w Eksploratorze" przenosi prosto do folderu. Kolory pokazują typ plików, a usuwanie idzie do Kosza.
 
-Samoaktualizacja pobiera plik tylko z GitHuba po HTTPS i sprawdza jego sumę SHA-256. Od wersji 1.4.2 wydania są dodatkowo podpisane kluczem wydawcy (plik `Sweeply.exe.sig`), a program odrzuca plik bez ważnego podpisu.
+<p align="center"><img src="docs/screenshots/02-mapa-dysku.png" alt="Mapa dysku" width="820"></p>
 
-## Budowanie ze źródeł
+### 🛠 Narzędzia systemowe i usługi Windows
+Podgląd RAM i procesów, puste foldery, duże pliki, uszkodzone skróty, cache ikon, profil Granie. **Usługi Windows** zmieniają tylko typ uruchomienia (Ręczny lub Wyłączony), zapisują poprzednią wartość i mają przycisk **Cofnij**. Usługi krytyczne są zablokowane.
 
-Wymagania: Windows, .NET 8 SDK.
+<p align="center"><img src="docs/screenshots/04-uslugi-windows.png" alt="Usługi Windows" width="820"></p>
 
-```bat
-build.bat
-```
+### 🩺 Raport zdrowia PC
+Ocena 0–100, dyski, pamięć i autostart, a do tego sekcja **Start systemu** z wpływem programów na czas uruchamiania. Na stronie głównej jest karta **Twój tydzień** z odzyskanym miejscem i aktualizacjami.
 
-## Prywatność
+<p align="center"><img src="docs/screenshots/05-raport-zdrowia.png" alt="Raport zdrowia PC" width="820"></p>
 
-Wersja publiczna nie ma kont, reklam ani telemetrii. Program działa lokalnie.
+### 🔋 Baterie urządzeń <sub>Plus</sub>
+Myszy, klawiatury, słuchawki i pady. Podczas ładowania widać napis „Ładowanie" i szacowany czas do pełna, liczony z kolejnych odczytów. Obsługa urządzeń SteelSeries, Logitech, Razer, HyperX, Corsair i kontrolerów PlayStation. Wpisy Logitech HID++ i Razer są nowe i testowane tylko na sztucznych ramkach.
 
-## Licencja
+👉 **[Pełna lista obsługiwanych urządzeń](docs/SUPPORTED_DEVICES.md)**
 
-[PolyForm Noncommercial 1.0.0](LICENSE): kod możesz czytać, uruchamiać, modyfikować i forkować do użytku niekomercyjnego. To licencja *source-available*, a nie open source w rozumieniu OSI.
+<p align="center"><img src="docs/screenshots/06-baterie-urzadzen.png" alt="Baterie urządzeń" width="820"></p>
 
-## Zgłaszanie błędów
+### 🧹 Szybkie czyszczenie
+Jedno kliknięcie na stronie głównej albo w menu zasobnika: Sweeply czyści pliki tymczasowe i cache, a po wszystkim pokazuje, ile miejsca odzyskano. Wyniki zbierają się w karcie **Twój tydzień**. Gdy zrobi się mało miejsca na dysku albo uzbiera się dużo śmieci, dostajesz powiadomienie w tle.
 
-Użyj zakładki Issues. Podaj wersję Windows i opisz, co się stało.
+### ✨ I jeszcze
+Czyszczenie plików z podglądem, wyszukiwarka funkcji (Ctrl+K), skróty klawiszowe, cache przeglądarek bez haseł i sesji, autostart, programy i gry, aktualizacje programów i sterowników z punktem przywracania, duplikaty plików, optymalizacja rejestru z kopią zapasową, raport prywatności i kopia ustawień na koncie (Plus). Każdy motyw ma własny efekt przy kursorze, a tryb „Prosty wygląd" wyłącza efekty.
 
-Copyright © 2026 Fryzmek
+## Plus
+Funkcje oznaczone jako Plus wymagają klucza Sweeply Plus. W publicznej wersji z tego repozytorium nie ma kont, reklam ani telemetrii.
+
+## Aktualizacje i bezpieczeństwo
+
+| | |
+|---|---|
+| **Skąd** | Tylko `github.com` i `githubusercontent.com` przez HTTPS, z tego repozytorium. |
+| **Zgoda** | Przed podmianą plików aplikacja pyta o zgodę, chyba że włączysz automatyczne aktualizacje. |
+| **Weryfikacja** | Suma SHA-256 oraz, od wersji 1.4.2, podpis ECDSA wydawcy (`Sweeply.exe.sig`). Podpis chroni aktualizacje, ale nie usuwa ostrzeżenia SmartScreen. |
+
+## Wymagania
+Windows 10 lub 11 (x64). Wersja z wydań jest samodzielna. Do budowania ze źródeł potrzebny jest .NET 8 SDK.
+
+---
+[PolyForm Noncommercial 1.0.0](LICENSE) · kod dostępny do wglądu i użytku niekomercyjnego (to nie licencja OSI) · [komponenty zewnętrzne](src/Sweeply.App/THIRD_PARTY_NOTICES.txt) · © Fryzmek

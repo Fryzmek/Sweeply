@@ -1,53 +1,79 @@
-# Sweeply
+<p align="center">
+  <a href="https://github.com/Fryzmek/Sweeply/releases/latest"><img src="docs/banner.png" alt="Sweeply, Windows cleanup and diagnostics" width="100%"></a>
+</p>
 
-**Windows cleanup and optimization in one lightweight app. No ads, no telemetry.**
+<p align="center"><b>A helper for Windows: it cleans, keeps things tidy and tells you what is worth fixing.</b><br>
+quick cleanup · disk map · services · health report · device batteries</p>
 
-> Polska wersja: [README.md](README.md)
+<p align="center">
+  <a href="https://github.com/Fryzmek/Sweeply/releases/latest"><img src="https://img.shields.io/github/v/release/Fryzmek/Sweeply?style=flat-square&label=version&color=3b82f6" alt="Version"></a>
+  <a href="https://github.com/Fryzmek/Sweeply/releases"><img src="https://img.shields.io/github/downloads/Fryzmek/Sweeply/total?style=flat-square&label=downloads&color=2dd4bf" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square" alt="Windows 10 and 11">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-8b5cf6?style=flat-square" alt="License"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/README-Polski-64748b?style=flat-square" alt="Polski"></a>
+</p>
 
-**VirusTotal:** https://www.virustotal.com/gui/file/939fe46afc739df23cd5a6c5e2847af03398574ca353417b498ef41065da76e3?nocache=1
+<p align="center">
+  <a href="docs/SUPPORTED_DEVICES.en.md"><img src="https://img.shields.io/badge/%F0%9F%94%8B%20Supported%20devices-see%20the%20list-2dd4bf?style=for-the-badge" alt="Supported devices"></a>
+</p>
 
-## Features
+<p align="center">
+  <img src="docs/screenshots/przeglad.gif" alt="Sweeply overview" width="860">
+</p>
 
-- **Disk analysis**: see what takes up space, right-click menu, Recycle Bin or permanent delete, extra confirmation for large deletions
-- **Cleaner**: temp files, caches, leftovers
-- **Duplicate finder**: sorted by wasted space
-- **Startup manager**: live view, one-click toggle
-- **Programs**: regular apps plus Steam, Epic and Microsoft Store games, uninstall with forced leftover removal
-- **Program updates**: checks installed programs and updates them in one click. When administrator rights are needed, Sweeply asks for them itself and finishes the update
-- **Drivers**: list, newer versions lookup (Windows Update, Microsoft catalog, vendors) and updates with a restore point
-- **Device batteries**: battery level of mice, keyboards, headsets and gamepads, with estimated remaining time
-- **Game mode**, **registry optimizer** (also automatic), **PC health report** and disk management (optimize, chkdsk, TRIM)
-- **Self-update**: a new version shows up on the home page, and one click downloads it from GitHub, verifies it and replaces the app. Automatic updates can be enabled in Settings
-- **Lower RAM usage**: the app trims its memory after startup and in the background
+> The app interface is in Polish.
 
-## Download
+## Get started
 
-Get the ready `.exe` from [Releases](../../releases). No build needed.
+1. Download `Sweeply.exe` from the [Releases](https://github.com/Fryzmek/Sweeply/releases/latest) page.
+2. Run it. The app asks for administrator rights because some tools change system settings.
+3. Windows SmartScreen may warn about an unknown publisher because the file has no paid Authenticode certificate. Choose "More info" and "Run anyway". The SHA-256 checksum is in every release description.
 
-Windows SmartScreen may warn about a new unsigned app. Choose "More info", then "Run anyway". The source is public and you can scan the file on VirusTotal. Every release lists the file's SHA-256 in its description.
+Build from source: .NET 8 SDK, then `dotnet publish src/Sweeply.App -c Release -r win-x64`.
 
-## Update security
+## Highlights
 
-Self-update downloads the file only from GitHub over HTTPS and verifies its SHA-256. Since version 1.4.2 releases are also signed with the publisher's key (file `Sweeply.exe.sig`), and the app rejects a file without a valid signature.
+### 🗺 Disk map
+Chart of the largest folders and files. Click to drill down, "Open in Explorer" jumps straight to the folder. Colors show file types, deletes go to the Recycle Bin.
 
-## Build from source
+<p align="center"><img src="docs/screenshots/02-mapa-dysku.png" alt="Disk map" width="820"></p>
 
-Requires Windows and the .NET 8 SDK.
+### 🛠 System tools and Windows services
+RAM and process view, empty folders, large files, broken shortcuts, icon cache, Game profile. **Windows services** only change the startup type (Manual or Disabled), remember the previous value and have an **Undo** button. Critical services are locked.
 
-```bat
-build.bat
-```
+<p align="center"><img src="docs/screenshots/04-uslugi-windows.png" alt="Windows services" width="820"></p>
 
-## Privacy
+### 🩺 PC health report
+0–100 score, disks, memory and startup items, plus a **System startup** section showing how programs affect boot time. The home page has a **Your week** card with recovered space and updates.
 
-No accounts, no ads, no telemetry. Everything runs locally.
+<p align="center"><img src="docs/screenshots/05-raport-zdrowia.png" alt="PC health report" width="820"></p>
 
-## License
+### 🔋 Device batteries <sub>Plus</sub>
+Mice, keyboards, headsets and gamepads. While charging you see a "Charging" label and an estimated time to full, computed from successive readings. Supports SteelSeries, Logitech, Razer, HyperX, Corsair and PlayStation controllers. The Logitech HID++ and Razer entries are new and only tested on synthetic frames.
 
-[PolyForm Noncommercial 1.0.0](LICENSE): you may read, run, modify and fork the code for non-commercial use. This is a *source-available* license, not OSI open source.
+👉 **[Full list of supported devices](docs/SUPPORTED_DEVICES.en.md)**
 
-## Bugs
+<p align="center"><img src="docs/screenshots/06-baterie-urzadzen.png" alt="Device batteries" width="820"></p>
 
-Use Issues. Include your Windows version and what happened.
+### 🧹 Quick cleanup
+One click on the home page or in the tray menu: Sweeply cleans temp files and caches and then shows how much space you got back. Results add up in the **Your week** card. When disk space runs low or junk piles up, you get a background notification.
 
-Copyright © 2026 Fryzmek
+### ✨ And more
+Cleanup with preview, a feature search (Ctrl+K), keyboard shortcuts, browser caches without passwords or sessions, startup manager, programs and games, program and driver updates with a restore point, duplicate finder, registry optimizer with a backup, privacy report and settings backup on your account (Plus). Every theme has its own cursor effect, and "Simple look" turns effects off.
+
+## Plus
+Features marked Plus need a Sweeply Plus key. The public version from this repository has no accounts, ads or telemetry.
+
+## Updates and security
+
+| | |
+|---|---|
+| **Source** | Only `github.com` and `githubusercontent.com` over HTTPS, from this repository. |
+| **Consent** | The app asks before replacing files, unless you enable automatic updates. |
+| **Verification** | SHA-256 checksum and, since 1.4.2, the publisher's ECDSA signature (`Sweeply.exe.sig`). The signature protects updates but does not remove the SmartScreen warning. |
+
+## Requirements
+Windows 10 or 11 (x64). The release build is self-contained. Building from source needs the .NET 8 SDK.
+
+---
+[PolyForm Noncommercial 1.0.0](LICENSE) · source available for viewing and non-commercial use (not an OSI license) · [third-party components](src/Sweeply.App/THIRD_PARTY_NOTICES.txt) · © Fryzmek
