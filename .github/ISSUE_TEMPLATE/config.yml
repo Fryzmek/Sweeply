@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Pytanie o zakup lub klucz Sweeply Plus
+    url: https://sweeply-app.pages.dev/konto
+    about: Sprawdź ważność klucza na stronie „Moje konto” albo napisz przez „Kontakt z administracją” w programie.
+  - name: Problem z bezpieczeństwem
+    url: https://github.com/Fryzmek/Sweeply/blob/main/SECURITY.md
+    about: Nie zgłaszaj luk publicznie. Zobacz, jak zgłosić je prywatnie.

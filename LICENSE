@@ -1,0 +1,45 @@
+Sweeply – Licencja użytkownika końcowego (EULA)
+Copyright (c) 2026 Sweeply. Wszelkie prawa zastrzeżone.
+
+1. Program Sweeply („Program”) jest chroniony prawem autorskim. Nie jest
+   programem typu open source. Kod źródłowy nie jest udostępniany.
+
+2. Możesz bezpłatnie pobrać Program z oficjalnych wydań w tym repozytorium
+   lub ze strony https://sweeply-app.pages.dev, zainstalować go i używać na
+   własnych komputerach, prywatnie i zawodowo. Funkcje Sweeply Plus wymagają
+   ważnego klucza licencyjnego, na zasadach z regulaminu sprzedaży.
+
+3. Bez pisemnej zgody właściciela praw nie wolno:
+   a) dekompilować, deasemblować ani w inny sposób odtwarzać kodu źródłowego
+      Programu, z wyjątkiem przypadków, w których bezwzględnie obowiązujące
+      prawo na to pozwala;
+   b) modyfikować Programu, tworzyć na jego podstawie utworów zależnych ani
+      omijać zabezpieczeń licencji i aktualizacji;
+   c) sprzedawać, wynajmować ani rozpowszechniać Programu lub jego zmienionych
+      wersji, w tym w pakietach z innym oprogramowaniem;
+   d) usuwać informacji o prawach autorskich i licencjach.
+
+4. Program jest dostarczany „tak jak jest”, bez gwarancji. W najszerszym
+   zakresie dozwolonym przez prawo właściciel praw nie odpowiada za szkody
+   wynikające z używania Programu. Przed zmianami w systemie warto mieć kopię
+   zapasową; Program tworzy punkty przywracania tam, gdzie to możliwe.
+
+5. Program zawiera komponenty stron trzecich na ich własnych licencjach,
+   wymienione w pliku THIRD_PARTY_NOTICES.txt. Te licencje mają pierwszeństwo
+   w zakresie tych komponentów.
+
+6. Wersje Programu i plików opublikowane wcześniej na innej licencji pozostają
+   objęte tamtą licencją. Ta licencja obowiązuje dla wydań od 1.7.6 i całej
+   zawartości tego repozytorium od dnia jej opublikowania.
+
+---
+
+Sweeply – End User License Agreement (summary in English)
+
+Sweeply is proprietary, closed-source software. You may download it for free
+from the official releases and use it on your own computers. Sweeply Plus
+features require a valid license key. You may not decompile, reverse engineer
+(except where mandatory law allows it), modify, redistribute, sell or bundle
+the program, or circumvent its license and update protection, without written
+permission. The program is provided "as is", without warranty. Third-party
+components are covered by their own licenses listed in THIRD_PARTY_NOTICES.txt.

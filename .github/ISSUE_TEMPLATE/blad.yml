@@ -1,0 +1,32 @@
+name: 🐞 Błąd
+description: Coś nie działa tak, jak powinno
+labels: ["błąd"]
+body:
+  - type: input
+    id: wersja
+    attributes:
+      label: Wersja Sweeply
+      description: Ustawienia → O programie
+      placeholder: np. 1.7.6
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Wersja Windows
+      placeholder: np. Windows 11 24H2
+  - type: textarea
+    id: opis
+    attributes:
+      label: Co się stało?
+      description: Opisz, co robiłeś, co się stało i czego się spodziewałeś. Nie wklejaj kluczy licencyjnych ani danych osobowych.
+    validations:
+      required: true
+  - type: textarea
+    id: kroki
+    attributes:
+      label: Jak to powtórzyć?
+      placeholder: |
+        1. Otwórz…
+        2. Kliknij…
+        3. Widzę…

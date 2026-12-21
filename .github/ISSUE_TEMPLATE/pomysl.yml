@@ -1,0 +1,11 @@
+name: 💡 Pomysł
+description: Zaproponuj nową funkcję albo zmianę
+labels: ["pomysł"]
+body:
+  - type: textarea
+    id: pomysl
+    attributes:
+      label: Co by Ci pomogło?
+      description: Opisz problem, który chcesz rozwiązać, i jak wyobrażasz sobie rozwiązanie.
+    validations:
+      required: true
