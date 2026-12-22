@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Fryzmek/Sweeply/releases/latest/download/Sweeply.exe"><b>⬇ Pobierz Sweeply.exe</b></a> ·
-  <a href="https://sweeply-app.pages.dev"><b>🌐 Strona</b></a> ·
-  <a href="https://sweeply-app.pages.dev/zmiany"><b>📜 Historia zmian</b></a> ·
+  <a href="https://github.com/Fryzmek/Sweeply/releases/latest/download/Sweeply.exe"><b>Pobierz Sweeply.exe</b></a> ·
+  <a href="https://sweeply-app.pages.dev"><b>Strona</b></a> ·
+  <a href="https://sweeply-app.pages.dev/zmiany"><b>Historia zmian</b></a> ·
   <a href="README.en.md">English</a>
 </p>
 
@@ -21,37 +21,41 @@
 
 <p align="center"><img src="docs/screenshots/start.png" alt="Ekran startowy Sweeply" width="900"></p>
 
-## ✨ Co potrafi
+## Co potrafi
 
 | | |
 |---|---|
-| 🛰 **Czarna skrzynka** | Zapisuje chwile, w których komputer zwolnił, także gdy Cię przy nim nie było, i mówi zwykłym językiem, który program był winny. |
-| 🧹 **Czyszczenie i mapa dysku** | Pliki tymczasowe, pamięć podręczna, stare instalatory. Wykres największych folderów, usuwanie do Kosza. |
-| 🚀 **Autostart i Koszt programów** | Widać, co spowalnia start Windows. Wyłączasz jednym kliknięciem, z przyciskiem Cofnij. |
-| 🎮 **Tryb gry** | Wydajna karta graficzna i priorytet dla Twoich gier, zamykanie zbędnych programów w tle, przywracanie po grze. |
-| ⬆️ **Aktualizacja programów** <sub>Plus</sub> | Codzienne sprawdzanie nowych wersji. Sweeply zamyka uruchomiony program, aktualizuje go i uruchamia ponownie. |
-| 🔧 **Sterowniki** <sub>Plus</sub> | Aktualizacje z Windows Update i katalogu Microsoft, naprawa urządzeń z błędem, kopia i przywracanie sterowników. |
-| 🔋 **Baterie urządzeń** <sub>Plus</sub> | Mysz, klawiatura, słuchawki i pad w jednym miejscu, plan ładowania i przypomnienie na noc. [Obsługiwane urządzenia](docs/SUPPORTED_DEVICES.md) |
-| 🩺 **Raport zdrowia PC** | Ocena komputera w punktach z historią i konkretnymi rzeczami do poprawy. |
+| **Czyszczenie plików** | Kosz, pliki tymczasowe, pamięć podręczna i stare aktualizacje Windows. „Porządek w Pobranych” znajduje stare instalatory. |
+| **Analiza dysku** | Co zajmuje miejsce, największe foldery i pliki, mapa dysku. Usunięte pliki trafiają do Kosza. |
+| **Autostart** | Wszystko, co uruchamia się z Windows, także aplikacje ze Sklepu, z oceną wpływu na start. |
+| **Laboratorium FPS** | Mierzy gry po Twojej zgodzie, bez nakładki. Mówi, co ogranicza FPS i które ustawienia naprawdę pomagają. |
+| **Raport zdrowia PC** | Ocena komputera w punktach i konkretne rzeczy do poprawy. |
+| **Zmiany w systemie** | Lista wszystkiego, co Sweeply zmienił w Windows, z cofaniem. |
+| **Czarna skrzynka** <sub>Plus</sub> | Zapisuje chwile, w których komputer zwolnił, także gdy Cię przy nim nie było, i wskazuje winny program. |
+| **Aktualizacja programów** <sub>Plus</sub> | Codzienne sprawdzanie nowych wersji. Sweeply zamyka program, aktualizuje go i uruchamia ponownie. |
+| **Sterowniki** <sub>Plus</sub> | Aktualizacje z Windows Update i katalogu Microsoft, naprawa urządzeń z błędem, kopia sterowników. |
+| **Baterie urządzeń** <sub>Plus</sub> | Mysz, klawiatura, słuchawki i pad w jednym miejscu, z planem ładowania. [Obsługiwane urządzenia](docs/SUPPORTED_DEVICES.md) |
 
-## 📸 Zrzuty ekranu
+## Zrzuty ekranu
 
 <table>
   <tr>
+    <td width="50%"><img src="docs/screenshots/analiza-dysku.png" alt="Analiza dysku"><p align="center"><b>Analiza dysku</b></p></td>
+    <td width="50%"><img src="docs/screenshots/czyszczenie.png" alt="Czyszczenie plików"><p align="center"><b>Czyszczenie plików</b></p></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/autostart.png" alt="Autostart"><p align="center"><b>Autostart</b></p></td>
+    <td width="50%"><img src="docs/screenshots/laboratorium-fps.png" alt="Laboratorium FPS"><p align="center"><b>Laboratorium FPS</b></p></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/baterie-urzadzen.png" alt="Baterie urządzeń"><p align="center"><b>Baterie urządzeń</b></p></td>
     <td width="50%"><img src="docs/screenshots/czarna-skrzynka.png" alt="Czarna skrzynka"><p align="center"><b>Czarna skrzynka</b></p></td>
-    <td width="50%"><img src="docs/screenshots/aktualizacje-programow.png" alt="Aktualizacja programów"><p align="center"><b>Aktualizacja programów</b></p></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/sterowniki.png" alt="Sterowniki"><p align="center"><b>Sterowniki</b></p></td>
-    <td><img src="docs/screenshots/baterie-urzadzen.png" alt="Baterie urządzeń"><p align="center"><b>Baterie urządzeń</b></p></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/raport-zdrowia.png" alt="Raport zdrowia PC"><p align="center"><b>Raport zdrowia PC</b></p></td>
-    <td><img src="docs/screenshots/mapa-dysku.png" alt="Mapa dysku"><p align="center"><b>Mapa dysku</b></p></td>
   </tr>
 </table>
 
-## 🚀 Jak zacząć
+<sub>Zrzuty z przykładowymi danymi.</sub>
+
+## Jak zacząć
 
 1. Pobierz **[Sweeply.exe](https://github.com/Fryzmek/Sweeply/releases/latest/download/Sweeply.exe)**. Nie wymaga instalacji ani konta.
 2. Uruchom plik. Sweeply prosi o uprawnienia administratora, bo część narzędzi zmienia ustawienia systemu.
@@ -59,11 +63,11 @@
 
 **Wymagania:** Windows 10 lub 11, 64-bit. Plik zawiera wszystko, co potrzebne do działania.
 
-## 💎 Sweeply Plus
+## Sweeply Plus
 
 Wersja podstawowa jest darmowa bez ograniczeń czasowych. Plus odblokowuje aktualizacje programów i sterowników, Baterie urządzeń, zdrowie dysków, duplikaty, rejestr z kopią, raport prywatności i kopię ustawień. Ceny i zakup: **[sweeply-app.pages.dev/#cennik](https://sweeply-app.pages.dev/#cennik)**.
 
-## 🔒 Bezpieczeństwo aktualizacji
+## Bezpieczeństwo aktualizacji
 
 | | |
 |---|---|
@@ -73,7 +77,7 @@ Wersja podstawowa jest darmowa bez ograniczeń czasowych. Plus odblokowuje aktua
 
 Znalazłeś problem z bezpieczeństwem? Zobacz [SECURITY.md](SECURITY.md).
 
-## 💬 Pomoc
+## Pomoc
 
 - Błąd lub pomysł: [zgłoś na GitHubie](https://github.com/Fryzmek/Sweeply/issues/new/choose) albo użyj „Kontaktu z administracją” w programie.
 - Pytania o zakup i klucz: [Moje konto](https://sweeply-app.pages.dev/konto) i FAQ na [stronie](https://sweeply-app.pages.dev/#faq).
